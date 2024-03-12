@@ -1,2 +1,2 @@
 Welcome to the paytm wiki!
- hu
+ hujs ks
